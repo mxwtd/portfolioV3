@@ -11,21 +11,21 @@
     "build:css": "tailwindcss -i ./src/input.css -o ./public/output.css"
   },
   "dependencies": {
-    "daisyui": "^2.51.5",
+    "daisyui": "^5.8.3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-draggable": "^4.4.5",
-    "react-router-dom": "^6.9.0"
+    "react-router-dom": "^6.30.6"
   },
   "devDependencies": {
     "@types/react": "^18.0.28",
     "@types/react-dom": "^18.0.11",
-    "@vitejs/plugin-legacy": "^4.0.2",
-    "@vitejs/plugin-react": "^3.1.0",
+    "@vitejs/plugin-legacy": "^8.2.5",
+    "@vitejs/plugin-react": "^6.3.1",
     "autoprefixer": "^10.4.14",
     "gh-pages": "^5.0.0",
-    "postcss": "^8.4.21",
-    "tailwindcss": "^3.3.1",
-    "vite": "^4.2.0"
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.4"
   }
 }
